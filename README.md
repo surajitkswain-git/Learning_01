@@ -1,2 +1,2 @@
 # Learning_01
-Learning
+This repository is created to practice.
